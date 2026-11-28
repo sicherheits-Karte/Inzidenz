@@ -22769,3 +22769,7 @@
 {"coords": [8.0667, 50.3833], "date": "2026-11-28"}, // Dornburg Limburg, aufbruch
 {"coords": [8.4414, 50.0919], "date": "2026-11-28"}, // Hofheim, entwendet
 {"coords": [10.0936, 48.8372], "date": "2026-11-28"}, // Einbruch Aalen, Einbruch
+{"coords": [6.8889, 49.9858], "date": "2026-11-28"}, // Dorf Wittlich, Diebstahl
+{"coords": [11.0299, 50.9848], "date": "2026-11-28"}, // Beute Erfurt, Einbruch
+{"coords": [8.0169, 50.3714], "date": "2026-11-28"}, // Diez, Einbrüche
+//{"coords": [], "date": "2026-11-28"} // Kördorf, Diebstahl

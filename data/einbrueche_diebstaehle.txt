@@ -22779,3 +22779,6 @@
 {"coords": [8.8075, 53.075], "date": "2026-11-29"}, // Supermarkt- Bremen, Raub
 {"coords": [11.1667, 50.35], "date": "2026-11-29"}, // Diebstahl Buntmetall Sonneberg, Diebstahl
 {"coords": [10.4, 53.25], "date": "2026-11-29"}, // Lüneburg, Einbrüche
+{"coords": [11.8556, 52.2722], "date": "2026-11-29"}, // Burg Stargard und Groß Nemerow Burg Stargard, Einbruch
+{"coords": [8.6139, 49.7236], "date": "2026-11-29"}, // Einsatz Zwingenberg, Raub
+{"coords": [8.0667, 50.3833], "date": "2026-11-29"}, // Personen Limburg, Diebstahl

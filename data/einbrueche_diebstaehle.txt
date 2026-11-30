@@ -22787,3 +22787,19 @@
 {"coords": [7.6, 49.2], "date": "2026-11-30"}, // Fitnessstudio Pirmasens, Diebstahl
 {"coords": [9.95, 52.15], "date": "2026-11-30"}, // Tätern Hildesheim, Einbruch
 {"coords": [9.95, 52.15], "date": "2026-11-29"}, // Hildesheim, gestohlen
+{"coords": [9.6536, 53.7547], "date": "2026-11-30"}, // Zeugenaufruf Elmshorn, Einbruch
+//{"coords": [], "date": "2026-11-30"} // bislang Unbekannter die Nordstraße mit einem möglicherweise entwendeten Leichtkraftrad der Marke Husqvarna, als Beamte den Fahrzeugführer im Rahmen einer Verkehrskontrolle kontrollieren wollten. Der Unbekannte flüchtete mit dem Leichtkraftrad über die Friedrichstraße, die Wachsenburgallee und fuhr anschließend mit augenscheinlich hoher Geschwindigkeit durch die Fußgängerzone. Nach derzeitigen, entwendet
+{"coords": [8.85, 48.9167], "date": "2026-11-30"}, // Wiernsheim, Einbrecher
+{"coords": [10.4, 53.25], "date": "2026-11-30"}, // Wohnwagens Lüneburg, Einbruch
+//{"coords": [], "date": "2026-11-30"} // Taschendiebstahl Bad Oeynhausen, Einbruch
+{"coords": [11.0833, 53.5167], "date": "2026-11-30"}, // Wittenburg gestohlen mehr, gestohlen
+{"coords": [6.8, 51.0], "date": "2026-11-30"}, // Zeugensuche Pulheim, Einbruch
+{"coords": [8.3833, 51.9], "date": "2026-11-30"}, // Benteler Gütersloh, Raub
+//{"coords": [], "date": "2026-11-30"} // der Tat gestört mehr, Einbrecher
+//{"coords": [], "date": "2026-11-30"} // Zeugen Groß Kummerfeld, Einbruch
+//{"coords": [], "date": "2026-11-30"} // Wassenberg, entwendet
+//{"coords": [], "date": "2026-11-30"} // Mehlbusch, Einbruch
+//{"coords": [], "date": "2026-11-30"} // Arsbeck, gestohlen
+//{"coords": [], "date": "2026-11-30"} // Lövenich, Einbrecher
+//{"coords": [], "date": "2026-11-30"} // Gillrath, Einbrüche
+//{"coords": [], "date": "2026-11-30"} // Gangelt, Diebstahl

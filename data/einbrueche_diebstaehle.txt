@@ -22782,3 +22782,8 @@
 {"coords": [11.8556, 52.2722], "date": "2026-11-29"}, // Burg Stargard und Groß Nemerow Burg Stargard, Einbruch
 {"coords": [8.6139, 49.7236], "date": "2026-11-29"}, // Einsatz Zwingenberg, Raub
 {"coords": [8.0667, 50.3833], "date": "2026-11-29"}, // Personen Limburg, Diebstahl
+{"coords": [7.6, 49.2], "date": "2026-11-30"}, // Kennzeichendiebstahl Pirmasens, Diebstahl
+{"coords": [7.6, 49.2], "date": "2026-11-30"}, // Pirmasens, Raub
+{"coords": [7.6, 49.2], "date": "2026-11-30"}, // Fitnessstudio Pirmasens, Diebstahl
+{"coords": [9.95, 52.15], "date": "2026-11-30"}, // Tätern Hildesheim, Einbruch
+{"coords": [9.95, 52.15], "date": "2026-11-29"}, // Hildesheim, gestohlen

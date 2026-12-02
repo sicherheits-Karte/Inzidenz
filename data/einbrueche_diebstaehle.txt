@@ -22809,3 +22809,9 @@
 {"coords": [7.82, 47.99], "date": "2026-12-01"}, // Freiburg, Einbruch
 {"coords": [8.8678, 49.9228], "date": "2026-12-01"}, // Münster, Raub
 {"coords": [10.25, 50.6833], "date": "2026-12-01"}, // Vogelsberg, entwendet
+{"coords": [11.9, 49.95], "date": "2026-12-02"}, // Brand Reutlingen, Einbrüche
+{"coords": [9.1919, 48.8975], "date": "2026-12-02"}, // Baldeckstraße Ludwigsburg, Einbruch
+{"coords": [9.1919, 48.8975], "date": "2026-12-02"}, // Wilhelmhofstraße Ludwigsburg, Einbruch
+{"coords": [9.2158, 50.91], "date": "2026-12-02"}, // Tipps Schwalmstadt, Diebstähle
+//{"coords": [], "date": "2026-12-02"} // Kein Ort gefunden, stehlen
+{"coords": [10.5833, 49.3], "date": "2026-12-02"}, // Ansbach, Einbrüche

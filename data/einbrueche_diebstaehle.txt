@@ -22815,3 +22815,14 @@
 {"coords": [9.2158, 50.91], "date": "2026-12-02"}, // Tipps Schwalmstadt, Diebstähle
 //{"coords": [], "date": "2026-12-02"} // Kein Ort gefunden, stehlen
 {"coords": [10.5833, 49.3], "date": "2026-12-02"}, // Ansbach, Einbrüche
+{"coords": [8.3667, 50.0], "date": "2026-12-03"}, // Tätern Bischofsheim, Einbruch
+{"coords": [8.45, 50.0167], "date": "2026-12-03"}, // Raunheim, Einbruch
+{"coords": [8.65, 49.3], "date": "2026-12-03"}, // Walldorf, gestohlen
+{"coords": [6.6393, 49.7556], "date": "2026-12-03"}, // Ehrang Trier, Raub
+{"coords": [6.5492, 51.2631], "date": "2026-12-03"}, // Willich, Einbruch
+{"coords": [6.5617, 51.3317], "date": "2026-12-03"}, // Werkzeugkoffern Krefeld, Einbruch
+//{"coords": [], "date": "2026-12-03"} // Kein Ort gefunden, stehlen
+{"coords": [8.6833, 50.5833], "date": "2026-12-03"}, // Giessen, Einbrecher
+{"coords": [10.8978, 48.3705], "date": "2026-12-03"}, // Einbruchdiebstahls Augsburg, Einbruch
+{"coords": [8.4111, 49.9917], "date": "2026-12-03"}, // Zeugen Rüsselsheim, eingebrochen
+{"coords": [10.135, 51.3783], "date": "2026-12-03"}, // Mithilfe Heilbad Heiligenstadt, Raub

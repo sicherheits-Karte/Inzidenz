@@ -22834,3 +22834,10 @@
 {"coords": [8.5331, 52.021], "date": "2026-12-04"}, // Bielefeld, Einbrecher
 {"coords": [8.0142, 53.4969], "date": "2026-12-04"}, // Sande, Einbruch
 {"coords": [6.6833, 51.6167], "date": "2026-12-04"}, // Diebstahl Voerde, Diebstahl
+{"coords": [9.9916, 48.3984], "date": "2026-12-04"}, // Haft Ulm, eingebrochen
+{"coords": [8.6806, 49.9894], "date": "2026-12-04"}, // versuchter Einbruch in der Langen Straße in der Greifswalder Innenstadt gemeldet. In diesem Zuge wurden vier Tatverdächtige vorläufig festgenommen, drei von ihnen wurden nach Abschluss der polizeilichen Maßnahmen wieder aus dem Gewahrsam entlassen, Einbruch
+{"coords": [9.1753, 47.6633], "date": "2026-12-04"}, // Konstanz, Einbrüche
+{"coords": [7.82, 47.99], "date": "2026-12-04"}, // Täterhinweise Freiburg, Diebstahl
+//{"coords": [], "date": "2026-12-04"} // Nachtragsmeldung Friesenheim, Einbruch
+{"coords": [10.0936, 48.8372], "date": "2026-12-04"}, // Sonstiges Aalen, Einbruch
+{"coords": [9.2167, 48.0833], "date": "2026-12-04"}, // Sigmaringen, Diebstähle

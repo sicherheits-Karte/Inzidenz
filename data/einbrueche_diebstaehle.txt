@@ -22826,3 +22826,11 @@
 {"coords": [10.8978, 48.3705], "date": "2026-12-03"}, // Einbruchdiebstahls Augsburg, Einbruch
 {"coords": [8.4111, 49.9917], "date": "2026-12-03"}, // Zeugen Rüsselsheim, eingebrochen
 {"coords": [10.135, 51.3783], "date": "2026-12-03"}, // Mithilfe Heilbad Heiligenstadt, Raub
+{"coords": [9.9916, 48.3984], "date": "2026-12-04"}, // Ulm, Einbruch
+{"coords": [10.4, 53.25], "date": "2026-12-04"}, // Lüneburg, Diebstähle
+//{"coords": [], "date": "2026-12-04"} // Kreis, Diebstahl
+{"coords": [9.2167, 48.5167], "date": "2026-12-04"}, // Mittelstadt, Diebstahl
+{"coords": [8.7, 51.7667], "date": "2026-12-04"}, // Elsen, Einbruch
+{"coords": [8.5331, 52.021], "date": "2026-12-04"}, // Bielefeld, Einbrecher
+{"coords": [8.0142, 53.4969], "date": "2026-12-04"}, // Sande, Einbruch
+{"coords": [6.6833, 51.6167], "date": "2026-12-04"}, // Diebstahl Voerde, Diebstahl

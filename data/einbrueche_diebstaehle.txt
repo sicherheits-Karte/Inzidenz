@@ -22842,3 +22842,14 @@
 {"coords": [10.0936, 48.8372], "date": "2026-12-04"}, // Sonstiges Aalen, Einbruch
 {"coords": [9.2167, 48.0833], "date": "2026-12-04"}, // Sigmaringen, Diebstähle
 {"coords": [13.6906, 53.8564], "date": "2026-12-04"}, // Anklam, Einbruch
+//{"coords": [], "date": "2026-12-05"} // Wohnungseinbruch Ostrach, Einbruch
+//{"coords": [], "date": "2026-12-05"} // Gerstungen, entwendet
+//{"coords": [], "date": "2026-12-05"} // Kreis, Diebstahl
+{"coords": [8.3667, 49.2167], "date": "2026-12-05"}, // Polizeigewahrsam Germersheim, Diebstahl
+{"coords": [8.6944, 49.4092], "date": "2026-12-05"}, // Heidelberg, Diebstahl
+{"coords": [8.2869, 52.7303], "date": "2026-12-05"}, // Vechta, Diebstahl
+{"coords": [9.1919, 48.8975], "date": "2026-12-05"}, // Einfamilienhaus Ludwigsburg, Einbruch
+{"coords": [9.1919, 48.8975], "date": "2026-12-05"}, // Mehrfamilienhauses Ludwigsburg, Einbruch
+{"coords": [9.1919, 48.8975], "date": "2026-12-05"}, // Wohnhäuser Ludwigsburg, Einbruch
+{"coords": [8.4414, 50.0919], "date": "2026-12-05"}, // Hofheim, Einbruch
+{"coords": [7.2431, 51.3464], "date": "2026-12-05"}, // Sprockhövel, Einbruch

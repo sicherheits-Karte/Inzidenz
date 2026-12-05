@@ -22853,3 +22853,7 @@
 {"coords": [9.1919, 48.8975], "date": "2026-12-05"}, // Wohnhäuser Ludwigsburg, Einbruch
 {"coords": [8.4414, 50.0919], "date": "2026-12-05"}, // Hofheim, Einbruch
 {"coords": [7.2431, 51.3464], "date": "2026-12-05"}, // Sprockhövel, Einbruch
+{"coords": [7.2333, 52.3167], "date": "2026-12-05"}, // Zeugen Schüttorf, Einbruch
+{"coords": [7.3194, 52.5236], "date": "2026-12-05"}, // Zeugen Lingen, Einbrecher
+{"coords": [8.25, 50.4833], "date": "2026-12-05"}, // Weilburg, Einbruch
+//{"coords": [], "date": "2026-12-05"} // Edesheim, Diebstahl

@@ -22841,3 +22841,4 @@
 //{"coords": [], "date": "2026-12-04"} // Nachtragsmeldung Friesenheim, Einbruch
 {"coords": [10.0936, 48.8372], "date": "2026-12-04"}, // Sonstiges Aalen, Einbruch
 {"coords": [9.2167, 48.0833], "date": "2026-12-04"}, // Sigmaringen, Diebstähle
+{"coords": [13.6906, 53.8564], "date": "2026-12-04"}, // Anklam, Einbruch

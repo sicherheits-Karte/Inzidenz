@@ -22857,3 +22857,5 @@
 {"coords": [7.3194, 52.5236], "date": "2026-12-05"}, // Zeugen Lingen, Einbrecher
 {"coords": [8.25, 50.4833], "date": "2026-12-05"}, // Weilburg, Einbruch
 //{"coords": [], "date": "2026-12-05"} // Edesheim, Diebstahl
+{"coords": [7.5, 50.5], "date": "2026-12-05"}, // Straße Rengsdorf, Raub
+{"coords": [9.95, 52.15], "date": "2026-12-05"}, // Zeugen Hildesheim, Einbruch

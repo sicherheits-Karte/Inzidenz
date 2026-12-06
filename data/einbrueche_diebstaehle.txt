@@ -22861,3 +22861,9 @@
 {"coords": [9.95, 52.15], "date": "2026-12-05"}, // Zeugen Hildesheim, Einbruch
 {"coords": [7.5903, 50.2308], "date": "2026-12-06"}, // Weihnachtsbaumes Boppard, entwendet
 {"coords": [10.9833, 51.1667], "date": "2026-12-06"}, // Straußfurt Sömmerda, Diebstahl
+{"coords": [9.4108, 53.1111], "date": "2026-12-06"}, // Rotenburg, Einbruch
+//{"coords": [], "date": "2026-12-06"} // Autoaufbruch Worbis, aufbruch
+{"coords": [8.1128, 49.1994], "date": "2026-12-06"}, // Landau, Einbruch
+{"coords": [6.7735, 51.2277], "date": "2026-12-06"}, // Festnahme Düsseldorf, Diebstahl
+//{"coords": [], "date": "2026-12-06"} // Ahr, entwendet
+{"coords": [9.9833, 53.3833], "date": "2026-12-06"}, // Hittfeld, Diebstahl

@@ -22859,3 +22859,5 @@
 //{"coords": [], "date": "2026-12-05"} // Edesheim, Diebstahl
 {"coords": [7.5, 50.5], "date": "2026-12-05"}, // Straße Rengsdorf, Raub
 {"coords": [9.95, 52.15], "date": "2026-12-05"}, // Zeugen Hildesheim, Einbruch
+{"coords": [7.5903, 50.2308], "date": "2026-12-06"}, // Weihnachtsbaumes Boppard, entwendet
+{"coords": [10.9833, 51.1667], "date": "2026-12-06"}, // Straußfurt Sömmerda, Diebstahl

@@ -22870,3 +22870,4 @@
 //{"coords": [], "date": "2026-12-06"} // Keppeln, entwendet
 {"coords": [9.95, 52.15], "date": "2026-12-06"}, // Zeugenaufruf Hildesheim, Einbruch
 {"coords": [7.2197, 51.5428], "date": "2026-12-06"}, // Zeugen Herne, Einbruch
+{"coords": [6.8319, 50.1981], "date": "2026-12-07"}, // Pützborn Daun, Einbruch

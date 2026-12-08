@@ -22887,3 +22887,17 @@
 {"coords": [11.8103, 50.5786], "date": "2026-12-08"}, // Kennzeichen Schleiz, Diebstahl
 {"coords": [8.8431, 49.8978], "date": "2026-12-08"}, // Verletzten Dieburg, Dieb
 //{"coords": [], "date": "2026-12-08"} // Lederhose, Diebstahl
+{"coords": [8.4142, 49.9308], "date": "2026-12-08"}, // Hinweise Trebur, Einbruch
+{"coords": [6.9603, 50.9375], "date": "2026-12-08"}, // Zeugen Köln, eingebrochen
+//{"coords": [], "date": "2026-12-08"} // Hünshoven, eingebrochen
+//{"coords": [], "date": "2026-12-08"} // Einfamilienhaus Geilenkirchen, Einbruch
+//{"coords": [], "date": "2026-12-08"} // Geilenkirchen, entwendet
+{"coords": [6.2833, 50.8167], "date": "2026-12-08"}, // Eschweiler, gestohlen
+{"coords": [9.4108, 53.1111], "date": "2026-12-08"}, // Rotenburg, Einbruch
+{"coords": [9.95, 52.15], "date": "2026-12-08"}, // Hildesheim Hildesheim, Raub
+{"coords": [8.5847, 53.5469], "date": "2026-12-08"}, // Neuemoorweg Bremerhaven, eingebrochen
+{"coords": [9.1919, 48.8975], "date": "2026-12-08"}, // Großingersheim Ludwigsburg, Einbrüche
+{"coords": [8.4414, 50.0919], "date": "2026-12-08"}, // Reizstoffsprühgerät Hofheim, Einbruch
+{"coords": [9.4667, 51.35], "date": "2026-12-08"}, // Vellmar, Diebstahl
+{"coords": [9.1919, 48.8975], "date": "2026-12-08"}, // Ludwigsburg, Einbruch
+{"coords": [8.2146, 53.1434], "date": "2026-12-08"}, // Zeugen Oldenburg, Einbruch

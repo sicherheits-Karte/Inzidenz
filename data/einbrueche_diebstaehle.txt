@@ -22884,3 +22884,6 @@
 {"coords": [9.1919, 48.8975], "date": "2026-12-07"}, // Wohnhäuser Ludwigsburg, Einbrüche
 //{"coords": [], "date": "2026-12-07"} // Seelscheid, Einbrecher
 {"coords": [10.0, 51.7064], "date": "2026-12-07"}, // Kreiensen Northeim, Einbruch
+{"coords": [11.8103, 50.5786], "date": "2026-12-08"}, // Kennzeichen Schleiz, Diebstahl
+{"coords": [8.8431, 49.8978], "date": "2026-12-08"}, // Verletzten Dieburg, Dieb
+//{"coords": [], "date": "2026-12-08"} // Lederhose, Diebstahl

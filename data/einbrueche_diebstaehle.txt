@@ -22910,3 +22910,8 @@
 //{"coords": [], "date": "2026-12-09"} // Boele, gestohlen
 {"coords": [8.6167, 49.6833], "date": "2026-12-09"}, // Täter Bensheim, Einbrecher
 {"coords": [10.0936, 48.8372], "date": "2026-12-09"}, // Pkw Aalen, Diebstahl
+{"coords": [9.2167, 48.4833], "date": "2026-12-09"}, // Raubdelikt Reutlingen, Raub
+//{"coords": [], "date": "2026-12-09"} // Kreis, Einbrüche
+{"coords": [7.2211, 50.3275], "date": "2026-12-09"}, // Haft Dienstgebiet Kriminalpolizei Mayen, Einbruch
+{"coords": [8.4661, 49.4878], "date": "2026-12-09"}, // Zeugenaufruf Mannheim, Einbrüche
+{"coords": [7.35, 52.15], "date": "2026-12-09"}, // Produktionshalle Steinfurt, Einbruch

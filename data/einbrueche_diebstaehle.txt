@@ -22915,3 +22915,7 @@
 {"coords": [7.2211, 50.3275], "date": "2026-12-09"}, // Haft Dienstgebiet Kriminalpolizei Mayen, Einbruch
 {"coords": [8.4661, 49.4878], "date": "2026-12-09"}, // Zeugenaufruf Mannheim, Einbrüche
 {"coords": [7.35, 52.15], "date": "2026-12-09"}, // Produktionshalle Steinfurt, Einbruch
+{"coords": [7.7689, 49.4447], "date": "2026-12-10"}, // Kaiserslautern, Einbrüche
+{"coords": [6.3319, 51.5194], "date": "2026-12-10"}, // Geldern, Dieb
+{"coords": [9.35, 53.2417], "date": "2026-12-10"}, // Schmuck Elsdorf, Raub
+{"coords": [7.1675, 51.9436], "date": "2026-12-10"}, // Täter Coesfeld, Einbruch

@@ -22923,3 +22923,7 @@
 //{"coords": [], "date": "2026-12-10"} // Zeugenhinweise Bingen, Einbrüche
 //{"coords": [], "date": "2026-12-10"} // Horhausen Horhausen, Einbruch
 {"coords": [11.5928, 50.6933], "date": "2026-12-10"}, // Pößneck, eingebrochen
+//{"coords": [], "date": "2026-12-11"} // Zeugen Bingen, Einbruch
+{"coords": [9.2844, 51.045], "date": "2026-12-11"}, // Betrugsmasche Kreis Borken, Diebstähle
+{"coords": [9.95, 52.15], "date": "2026-12-11"}, // Zeugenaufruf Hildesheim, Einbruch
+{"coords": [7.4017, 50.4397], "date": "2026-12-11"}, // Andernach, Diebstahl

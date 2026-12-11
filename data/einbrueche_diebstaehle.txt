@@ -22919,3 +22919,7 @@
 {"coords": [6.3319, 51.5194], "date": "2026-12-10"}, // Geldern, Dieb
 {"coords": [9.35, 53.2417], "date": "2026-12-10"}, // Schmuck Elsdorf, Raub
 {"coords": [7.1675, 51.9436], "date": "2026-12-10"}, // Täter Coesfeld, Einbruch
+//{"coords": [], "date": "2026-12-10"} // Rhein, Einbruch
+//{"coords": [], "date": "2026-12-10"} // Zeugenhinweise Bingen, Einbrüche
+//{"coords": [], "date": "2026-12-10"} // Horhausen Horhausen, Einbruch
+{"coords": [11.5928, 50.6933], "date": "2026-12-10"}, // Pößneck, eingebrochen

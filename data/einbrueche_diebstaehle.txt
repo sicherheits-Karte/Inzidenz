@@ -22927,3 +22927,16 @@
 {"coords": [9.2844, 51.045], "date": "2026-12-11"}, // Betrugsmasche Kreis Borken, Diebstähle
 {"coords": [9.95, 52.15], "date": "2026-12-11"}, // Zeugenaufruf Hildesheim, Einbruch
 {"coords": [7.4017, 50.4397], "date": "2026-12-11"}, // Andernach, Diebstahl
+{"coords": [7.5314, 52.5536], "date": "2026-12-12"}, // Pkw Lengerich, entwendet
+{"coords": [7.7806, 53.5769], "date": "2026-12-12"}, // Wittmund, entwendet
+{"coords": [11.0299, 50.9848], "date": "2026-12-12"}, // Vereinsheim Erfurt, Dieb
+{"coords": [10.0936, 48.8372], "date": "2026-12-12"}, // Aalen, Einbruch
+{"coords": [10.0936, 48.8372], "date": "2026-12-12"}, // Aalen, Einbrüche
+{"coords": [8.875, 53.05], "date": "2026-12-12"}, // Osterholz, gestohlen
+{"coords": [7.6333, 51.6667], "date": "2026-12-12"}, // Werne, entwendet
+{"coords": [8.2869, 52.7303], "date": "2026-12-12"}, // Vechta, Einbruch
+{"coords": [8.6306, 53.05], "date": "2026-12-12"}, // Einfamilienhaus Delmenhorst, Einbruch
+//{"coords": [], "date": "2026-12-12"} // Siebeldingen, entwendet
+{"coords": [8.1128, 49.1994], "date": "2026-12-12"}, // Euro Landau, Einbruch
+{"coords": [8.6306, 53.05], "date": "2026-12-12"}, // Mehrfamilienhaus Delmenhorst, Einbruch
+{"coords": [8.6306, 53.05], "date": "2026-12-12"}, // Delmenhorst, Diebstahl

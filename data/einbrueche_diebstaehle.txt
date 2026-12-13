@@ -22940,3 +22940,8 @@
 {"coords": [8.1128, 49.1994], "date": "2026-12-12"}, // Euro Landau, Einbruch
 {"coords": [8.6306, 53.05], "date": "2026-12-12"}, // Mehrfamilienhaus Delmenhorst, Einbruch
 {"coords": [8.6306, 53.05], "date": "2026-12-12"}, // Delmenhorst, Diebstahl
+{"coords": [9.95, 52.15], "date": "2026-12-13"}, // Zeugenaufruf Hildesheim, Einbruch
+{"coords": [7.9833, 51.95], "date": "2026-12-13"}, // Warendorf, Einbruch
+{"coords": [7.5978, 50.3597], "date": "2026-12-12"}, // Untersuchungshaft Koblenz, Diebstahl
+{"coords": [7.4614, 50.4286], "date": "2026-12-12"}, // Bereich Galerie Neuwied, Diebstahl
+{"coords": [8.4942, 49.8342], "date": "2026-12-12"}, // Hinweise Riedstadt, Einbrecher

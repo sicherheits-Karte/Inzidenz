@@ -22945,3 +22945,9 @@
 {"coords": [7.5978, 50.3597], "date": "2026-12-12"}, // Untersuchungshaft Koblenz, Diebstahl
 {"coords": [7.4614, 50.4286], "date": "2026-12-12"}, // Bereich Galerie Neuwied, Diebstahl
 {"coords": [8.4942, 49.8342], "date": "2026-12-12"}, // Hinweise Riedstadt, Einbrecher
+{"coords": [11.0299, 50.9848], "date": "2026-12-13"}, // Erfurt, Diebstahl
+{"coords": [8.1128, 49.1994], "date": "2026-12-13"}, // Zeugen Landau, gestohlen
+{"coords": [10.0936, 48.8372], "date": "2026-12-13"}, // Aalen, Einbruch
+{"coords": [10.0936, 48.8372], "date": "2026-12-13"}, // Aalen, Einbrüche
+//{"coords": [], "date": "2026-12-13"} // Hüsten, Raub
+{"coords": [8.24, 50.0822], "date": "2026-12-13"}, // Vorgarten Wiesbaden, Einbrecher

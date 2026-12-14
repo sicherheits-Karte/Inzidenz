@@ -22951,3 +22951,4 @@
 {"coords": [10.0936, 48.8372], "date": "2026-12-13"}, // Aalen, Einbrüche
 //{"coords": [], "date": "2026-12-13"} // Hüsten, Raub
 {"coords": [8.24, 50.0822], "date": "2026-12-13"}, // Vorgarten Wiesbaden, Einbrecher
+{"coords": [8.5786, 49.5383], "date": "2026-12-13"}, // Verletzen Gemarkung Viernheim, Dieb

@@ -22952,3 +22952,7 @@
 //{"coords": [], "date": "2026-12-13"} // Hüsten, Raub
 {"coords": [8.24, 50.0822], "date": "2026-12-13"}, // Vorgarten Wiesbaden, Einbrecher
 {"coords": [8.5786, 49.5383], "date": "2026-12-13"}, // Verletzen Gemarkung Viernheim, Dieb
+{"coords": [12.8833, 54.2], "date": "2026-12-15"}, // Richtenberg, Raub
+{"coords": [6.6393, 49.7556], "date": "2026-12-14"}, // Trier, Diebstahl
+{"coords": [10.8978, 48.3705], "date": "2026-12-14"}, // Kraftfahrzeug Augsburg, Diebstahl
+{"coords": [10.8978, 48.3705], "date": "2026-12-14"}, // Ladendiebstahl Augsburg, Diebstahl

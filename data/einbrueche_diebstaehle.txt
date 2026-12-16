@@ -22975,3 +22975,8 @@
 {"coords": [7.3167, 52.3333], "date": "2026-12-16"}, // Emsbüren, entwendet
 {"coords": [9.9916, 48.3984], "date": "2026-12-16"}, // Ulm, Dieb
 {"coords": [9.4108, 53.1111], "date": "2026-12-16"}, // Rotenburg, Einbruch
+{"coords": [9.95, 52.15], "date": "2026-12-16"}, // Einfamilienhaus Hildesheim, Einbruch
+{"coords": [8.24, 50.0822], "date": "2026-12-16"}, // Verkehrskontrollen Wiesbaden, Einbrüche
+//{"coords": [], "date": "2026-12-16"} // Kupferdiebstahl Bad Gandersheim, Diebstahl
+//{"coords": [], "date": "2026-12-16"} // Kreis, Dieb
+//{"coords": [], "date": "2026-12-16"} // einem Hinterhof. Die Täter machten sich an einer der Türen zu schaffen und versuchten, diese gewaltsam zu öffnen. Nach derzeitigen Erkenntnissen ist davon auszugehen, dass die Langfinger, aufbruch

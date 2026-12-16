@@ -22965,3 +22965,13 @@
 {"coords": [7.0982, 50.7374], "date": "2026-12-15"}, // Bonn, Raub
 //{"coords": [], "date": "2026-12-15"} // Bingen, Einbrüche
 {"coords": [10.8978, 48.3705], "date": "2026-12-15"}, // Wohnungseinbruch Augsburg, Einbruch
+{"coords": [8.2036, 48.8572], "date": "2026-12-16"}, // Rastatt, Raub
+{"coords": [9.9916, 48.3984], "date": "2026-12-16"}, // Ulm, Diebstahl
+{"coords": [8.4833, 49.9167], "date": "2026-12-16"}, // Gerau, Dieb
+{"coords": [10.25, 50.6833], "date": "2026-12-16"}, // Einfamilienhaus Vogelsberg, Einbruch
+{"coords": [9.6333, 51.65], "date": "2026-12-16"}, // Diebstahl Uslar, Diebstahl
+{"coords": [8.2146, 53.1434], "date": "2026-12-16"}, // Zeugen Oldenburg, Einbruch
+//{"coords": [], "date": "2026-12-16"} // Firmengelände Georgsdorf, Diebstahl
+{"coords": [7.3167, 52.3333], "date": "2026-12-16"}, // Emsbüren, entwendet
+{"coords": [9.9916, 48.3984], "date": "2026-12-16"}, // Ulm, Dieb
+{"coords": [9.4108, 53.1111], "date": "2026-12-16"}, // Rotenburg, Einbruch

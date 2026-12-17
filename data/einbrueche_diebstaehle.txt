@@ -22991,3 +22991,12 @@
 {"coords": [6.55, 51.4667], "date": "2026-12-17"}, // Vluyn, gestohlen
 {"coords": [8.6306, 53.05], "date": "2026-12-17"}, // Delmenhorst, Einbruch
 {"coords": [9.95, 52.15], "date": "2026-12-17"}, // Scooters Hildesheim, Diebstahl
+{"coords": [11.3239, 50.9795], "date": "2026-12-17"}, // Straftaten Weimar, Einbrüche
+{"coords": [6.9194, 51.9944], "date": "2026-12-17"}, // Stadtlohn, gestohlen
+//{"coords": [], "date": "2026-12-17"} // Bad Salzungen, gestohlen
+{"coords": [10.4167, 50.55], "date": "2026-12-17"}, // Meiningen, Diebstahl
+//{"coords": [], "date": "2026-12-17"} // Steinbruchs Crock, Einbruch
+{"coords": [10.6944, 50.6111], "date": "2026-12-17"}, // Mitarbeiter Suhl, Dieb
+{"coords": [8.2146, 53.1434], "date": "2026-12-17"}, // Zeugen Oldenburg, Diebstahl
+//{"coords": [], "date": "2026-12-17"} // Marienborn, Raub
+{"coords": [9.1828, 48.7756], "date": "2026-12-17"}, // Stuttgart- Mühlhausen, eingebrochen

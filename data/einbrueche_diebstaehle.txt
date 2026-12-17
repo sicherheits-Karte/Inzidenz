@@ -22980,3 +22980,4 @@
 //{"coords": [], "date": "2026-12-16"} // Kupferdiebstahl Bad Gandersheim, Diebstahl
 //{"coords": [], "date": "2026-12-16"} // Kreis, Dieb
 //{"coords": [], "date": "2026-12-16"} // einem Hinterhof. Die Täter machten sich an einer der Türen zu schaffen und versuchten, diese gewaltsam zu öffnen. Nach derzeitigen Erkenntnissen ist davon auszugehen, dass die Langfinger, aufbruch
+{"coords": [6.4833, 50.8], "date": "2026-12-16"}, // Klinik Düren, Raub

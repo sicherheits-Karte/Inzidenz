@@ -23035,3 +23035,6 @@
 {"coords": [10.8978, 48.3705], "date": "2026-12-18"}, // Zeugen Augsburg, Raub
 {"coords": [10.4, 53.25], "date": "2026-12-18"}, // Lüneburg, Einbruch
 {"coords": [8.6833, 50.5833], "date": "2026-12-18"}, // Giessen, Einbrüche
+{"coords": [9.9333, 52.9667], "date": "2026-12-18"}, // Heidekreis, Einbruch
+{"coords": [9.2167, 48.4833], "date": "2026-12-18"}, // Reutlingen, Einbruch
+//{"coords": [], "date": "2026-12-18"} // Höhe, Einbrüche

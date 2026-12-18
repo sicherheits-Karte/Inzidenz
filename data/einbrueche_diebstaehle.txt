@@ -23010,3 +23010,4 @@
 {"coords": [7.7689, 49.4447], "date": "2026-12-17"}, // Moment Kaiserslautern, Dieb
 {"coords": [14.2667, 52.1], "date": "2026-12-17"}, // Friedland, Raub
 {"coords": [8.5786, 49.5383], "date": "2026-12-17"}, // Viernheim, Raub
+//{"coords": [], "date": "2026-12-18"} // Büchtingstraße, Diebstahl

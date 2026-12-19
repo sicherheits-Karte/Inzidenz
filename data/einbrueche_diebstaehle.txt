@@ -23056,3 +23056,4 @@
 {"coords": [11.65, 50.45], "date": "2026-12-19"}, // Kfz Bad Lobenstein, entwendet
 {"coords": [8.0667, 50.3833], "date": "2026-12-19"}, // Limburg, Einbruch
 {"coords": [8.875, 53.05], "date": "2026-12-19"}, // Osterholz, Einbruch
+//{"coords": [], "date": "2026-12-19"} // unwegsamem Gelände mehr, Raub

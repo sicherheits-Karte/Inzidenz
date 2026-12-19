@@ -23047,3 +23047,8 @@
 {"coords": [7.1856, 51.3994], "date": "2026-12-19"}, // Einfamilienhaus Hattingen, Einbruch
 {"coords": [7.6333, 51.6167], "date": "2026-12-19"}, // Mehrfamilienhaus Bergkamen, Einbruch
 //{"coords": [], "date": "2026-12-19"} // Mehrfamilienhauses Holzwickede, Einbruch
+//{"coords": [], "date": "2026-12-19"} // Wohnung Vorderweidenthal, Diebstahl
+//{"coords": [], "date": "2026-12-19"} // Höhe, Einbruch
+{"coords": [9.2167, 48.4833], "date": "2026-12-19"}, // Raub Reutlingen, Einbrüche
+{"coords": [10.0936, 48.8372], "date": "2026-12-19"}, // Einbruch Aalen, Einbruch
+{"coords": [10.0936, 48.8372], "date": "2026-12-19"}, // Einbrüche Aalen, Einbrüche

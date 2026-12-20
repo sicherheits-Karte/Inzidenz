@@ -23057,3 +23057,4 @@
 {"coords": [8.0667, 50.3833], "date": "2026-12-19"}, // Limburg, Einbruch
 {"coords": [8.875, 53.05], "date": "2026-12-19"}, // Osterholz, Einbruch
 //{"coords": [], "date": "2026-12-19"} // unwegsamem Gelände mehr, Raub
+{"coords": [7.3208, 49.6922], "date": "2026-12-20"}, // wurden mehrere Fahrzeuginsassen verletzt. Zwei Fahrzeuge waren nicht mehr fahrbereit. Die L160 wurde für die Zeit der Unfallaufnahme vollumfänglich gesperrt. Neben der Polizei Idar-Oberstein waren, Einbruch

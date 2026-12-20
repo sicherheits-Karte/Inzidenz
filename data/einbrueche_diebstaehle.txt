@@ -23083,3 +23083,4 @@
 //{"coords": [], "date": "2026-12-20"} // Zeugen Mellendorf, Diebstahl
 {"coords": [12.0333, 49.8667], "date": "2026-12-20"}, // Haus Warendorf, Einbruch
 //{"coords": [], "date": "2026-12-20"} // Flucht Hagenburg, Einbruch
+{"coords": [6.7735, 51.2277], "date": "2026-12-20"}, // Düsseldorf, Einbruch

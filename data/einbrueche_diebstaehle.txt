@@ -23094,3 +23094,10 @@
 {"coords": [8.8667, 51.9333], "date": "2026-12-21"}, // Lippe, Einbruch
 {"coords": [8.6231, 52.3061], "date": "2026-12-21"}, // Seniorin Lübbecke, Einbrüche
 {"coords": [7.0982, 50.7374], "date": "2026-12-21"}, // Hinweise Bonn, Einbrüche
+{"coords": [11.4012, 53.6355], "date": "2026-12-21"}, // Schwerin Schwerin, Raub
+{"coords": [7.7689, 49.4447], "date": "2026-12-21"}, // Grundschule Kaiserslautern, eingebrochen
+{"coords": [7.7689, 49.4447], "date": "2026-12-21"}, // Kaiserslautern, gestohlen
+//{"coords": [], "date": "2026-12-21"} // Zeugen Hornberg, Einbrüche
+{"coords": [9.2167, 48.4833], "date": "2026-12-21"}, // Weitere Einbrüche Reutlingen, Einbruch
+{"coords": [8.6833, 50.5833], "date": "2026-12-21"}, // Giessen, Einbrecher
+{"coords": [8.4661, 49.4878], "date": "2026-12-21"}, // Zeugenaufruf Mannheim, stehlen

@@ -23101,3 +23101,4 @@
 {"coords": [9.2167, 48.4833], "date": "2026-12-21"}, // Weitere Einbrüche Reutlingen, Einbruch
 {"coords": [8.6833, 50.5833], "date": "2026-12-21"}, // Giessen, Einbrecher
 {"coords": [8.4661, 49.4878], "date": "2026-12-21"}, // Zeugenaufruf Mannheim, stehlen
+{"coords": [7.2, 51.6167], "date": "2026-12-21"}, // Recklinghausen, Raub

@@ -23113,3 +23113,10 @@
 {"coords": [7.9139, 51.5528], "date": "2026-12-22"}, // Werl, Einbruch
 {"coords": [7.9833, 51.95], "date": "2026-12-22"}, // Einbrecher Warendorf, Einbruch
 {"coords": [8.6833, 52.15], "date": "2026-12-22"}, // Zeugen Herford, entwendet
+{"coords": [7.82, 47.99], "date": "2026-12-22"}, // Freiburg, Dieb
+{"coords": [7.82, 47.99], "date": "2026-12-22"}, // Kennzeichendiebstählen Freiburg, Diebstähle
+//{"coords": [], "date": "2026-12-22"} // Merkurstraße, Einbruch
+{"coords": [9.2167, 48.4833], "date": "2026-12-22"}, // Verkehrsdelikt Reutlingen, Einbruch
+//{"coords": [], "date": "2026-12-22"} // Schmuck Uedem, Einbruch
+{"coords": [9.1919, 48.8975], "date": "2026-12-22"}, // Ludwigsburg, Dieb
+//{"coords": [], "date": "2026-12-22"} // Wendel, Raub

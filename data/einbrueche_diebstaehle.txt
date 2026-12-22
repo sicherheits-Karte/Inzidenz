@@ -23120,3 +23120,5 @@
 //{"coords": [], "date": "2026-12-22"} // Schmuck Uedem, Einbruch
 {"coords": [9.1919, 48.8975], "date": "2026-12-22"}, // Ludwigsburg, Dieb
 //{"coords": [], "date": "2026-12-22"} // Wendel, Raub
+{"coords": [8.6944, 49.4092], "date": "2026-12-22"}, // Heidelberg, Raub
+{"coords": [8.6944, 49.4092], "date": "2026-12-22"}, // Heidelberg, eigentumsdelikt

@@ -23123,3 +23123,17 @@
 {"coords": [8.6944, 49.4092], "date": "2026-12-22"}, // Heidelberg, Raub
 {"coords": [8.6944, 49.4092], "date": "2026-12-22"}, // Heidelberg, eigentumsdelikt
 //{"coords": [], "date": "2026-12-23"} // Hinweise Waldalgesheim, Diebstahl
+{"coords": [9.6264, 51.8828], "date": "2026-12-23"}, // Stadtoldendorf, Einbruch
+{"coords": [7.75, 51.3833], "date": "2026-12-23"}, // Diebe Hemer, eingebrochen
+{"coords": [7.7, 51.375], "date": "2026-12-23"}, // Diebstahlsdelikten Iserlohn, Diebstahl
+{"coords": [8.6306, 53.05], "date": "2026-12-23"}, // Brake Delmenhorst, Einbruch
+{"coords": [8.3333, 51.4833], "date": "2026-12-23"}, // Belecke, Raub
+{"coords": [7.1675, 51.9436], "date": "2026-12-23"}, // Einbruch Coesfeld, Einbruch
+{"coords": [9.6536, 53.7547], "date": "2026-12-23"}, // Haft Elmshorn, Diebstähle
+//{"coords": [], "date": "2026-12-23"} // Nieheim, Raub
+{"coords": [10.0936, 48.8372], "date": "2026-12-23"}, // Widerstand Aalen, Einbrüche
+{"coords": [6.2333, 51.5833], "date": "2026-12-23"}, // Kevelaer, entwendet
+{"coords": [6.7872, 50.6606], "date": "2026-12-23"}, // Euskirchen Euskirchen, Diebstahl
+{"coords": [7.1675, 51.9436], "date": "2026-12-23"}, // Coesfeld, entwendet
+{"coords": [10.7292, 50.4258], "date": "2026-12-23"}, // Paketdiebstahl Hildburghausen, Diebstahl
+{"coords": [8.35, 51.3167], "date": "2026-12-23"}, // Hochsauerlandkreis, Einbrüche

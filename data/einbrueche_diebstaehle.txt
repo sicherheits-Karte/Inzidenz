@@ -23137,3 +23137,12 @@
 {"coords": [7.1675, 51.9436], "date": "2026-12-23"}, // Coesfeld, entwendet
 {"coords": [10.7292, 50.4258], "date": "2026-12-23"}, // Paketdiebstahl Hildburghausen, Diebstahl
 {"coords": [8.35, 51.3167], "date": "2026-12-23"}, // Hochsauerlandkreis, Einbrüche
+{"coords": [9.2167, 48.4833], "date": "2026-12-23"}, // Einbruch Reutlingen, Einbruch
+//{"coords": [], "date": "2026-12-23"} // bei Verkehrsunfall verletzt, gestohlen
+//{"coords": [], "date": "2026-12-23"} // Einfamilienhaus, Einbruch
+{"coords": [8.4661, 49.4878], "date": "2026-12-23"}, // Auto Mannheim, Diebstahl
+{"coords": [8.5331, 52.021], "date": "2026-12-23"}, // Apotheke Bielefeld, Einbruch
+{"coords": [9.5694, 54.5153], "date": "2026-12-23"}, // Erfolg Schleswig, Einbruch
+{"coords": [7.82, 47.99], "date": "2026-12-23"}, // Freiburg, Diebstahl
+{"coords": [9.2167, 48.4833], "date": "2026-12-23"}, // Reutlingen, Raub
+//{"coords": [], "date": "2026-12-23"} // Diebstahl Willstätt, Diebstahl

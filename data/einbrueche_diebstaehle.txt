@@ -23146,3 +23146,7 @@
 {"coords": [7.82, 47.99], "date": "2026-12-23"}, // Freiburg, Diebstahl
 {"coords": [9.2167, 48.4833], "date": "2026-12-23"}, // Reutlingen, Raub
 //{"coords": [], "date": "2026-12-23"} // Diebstahl Willstätt, Diebstahl
+{"coords": [9.6106, 47.7828], "date": "2026-12-23"}, // Ravensburg, Einbruch
+{"coords": [9.95, 52.15], "date": "2026-12-23"}, // Hoheneggelsen Hildesheim, Einbruch
+//{"coords": [], "date": "2026-12-23"} // Straße, Diebstahl
+{"coords": [8.9167, 52.3], "date": "2026-12-23"}, // Minden, gestohlen

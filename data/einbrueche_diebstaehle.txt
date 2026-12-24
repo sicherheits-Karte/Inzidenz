@@ -23169,3 +23169,9 @@
 {"coords": [7.8333, 51.7], "date": "2026-12-24"}, // Heessen, Diebstahl
 //{"coords": [], "date": "2026-12-24"} // Einbruchdiebstahl Isernhagen, Einbruch
 {"coords": [8.875, 53.05], "date": "2026-12-24"}, // Osterholz, Einbruch
+//{"coords": [], "date": "2026-12-24"} // Roxheim, Raub
+{"coords": [6.8889, 49.9858], "date": "2026-12-24"}, // Einfamilienhaus Wittlich, Einbruch
+{"coords": [10.95, 50.8333], "date": "2026-12-24"}, // Arnstadt, entwendet
+{"coords": [7.6672, 49.7072], "date": "2026-12-24"}, // Meisenheim, Diebstahl
+{"coords": [10.9667, 50.8833], "date": "2026-12-24"}, // Ichtershausen, Diebstahl
+//{"coords": [], "date": "2026-12-24"} // leistungsstarkes Industrieschweißgerät von einer Reparaturwerkstatt der Stralsunder Volkswerft, welche bis April, Diebstahl

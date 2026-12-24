@@ -23156,3 +23156,16 @@
 //{"coords": [], "date": "2026-12-24"} // Ingbert, Einbruch
 {"coords": [9.9158, 51.5413], "date": "2026-12-24"}, // Göttinger Innenstadt Göttingen, Raub
 //{"coords": [], "date": "2026-12-24"} // Alpaka Hof Pronsfeld Pronsfeld, Einbruch
+{"coords": [9.9916, 48.3984], "date": "2026-12-24"}, // Ulm, Einbrecher
+{"coords": [8.0667, 50.3833], "date": "2026-12-24"}, // Limburg, Einbruch
+{"coords": [11.8103, 50.5786], "date": "2026-12-24"}, // Schleiz, Diebstahl
+//{"coords": [], "date": "2026-12-24"} // Höhe, Einbruch
+{"coords": [8.4311, 49.3194], "date": "2026-12-24"}, // Gewerbsmäßiger Ladendiebstahl Speyer, Diebstahl
+{"coords": [7.8153, 48.5708], "date": "2026-12-24"}, // Raub Kehl, Raub
+//{"coords": [], "date": "2026-12-24"} // Kiosks Isernhagen, Diebstahl
+{"coords": [7.6889, 51.5347], "date": "2026-12-24"}, // Unna, Diebstahl
+{"coords": [6.4333, 51.2], "date": "2026-12-24"}, // Jugendzentrum Mönchengladbach, Einbruch
+{"coords": [9.2167, 48.4833], "date": "2026-12-24"}, // Körperverletzungsdelikte Reutlingen, Einbrüche
+{"coords": [7.8333, 51.7], "date": "2026-12-24"}, // Heessen, Diebstahl
+//{"coords": [], "date": "2026-12-24"} // Einbruchdiebstahl Isernhagen, Einbruch
+{"coords": [8.875, 53.05], "date": "2026-12-24"}, // Osterholz, Einbruch

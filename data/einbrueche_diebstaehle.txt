@@ -23150,3 +23150,9 @@
 {"coords": [9.95, 52.15], "date": "2026-12-23"}, // Hoheneggelsen Hildesheim, Einbruch
 //{"coords": [], "date": "2026-12-23"} // Straße, Diebstahl
 {"coords": [8.9167, 52.3], "date": "2026-12-23"}, // Minden, gestohlen
+{"coords": [8.4661, 49.4878], "date": "2026-12-24"}, // Korrekturmeldung Mannheim, Diebstahl
+//{"coords": [], "date": "2026-12-24"} // Stromaggregat und Kettensägen, Diebstahl
+{"coords": [11.3239, 50.9795], "date": "2026-12-24"}, // Weimar, entwendet
+//{"coords": [], "date": "2026-12-24"} // Ingbert, Einbruch
+{"coords": [9.9158, 51.5413], "date": "2026-12-24"}, // Göttinger Innenstadt Göttingen, Raub
+//{"coords": [], "date": "2026-12-24"} // Alpaka Hof Pronsfeld Pronsfeld, Einbruch

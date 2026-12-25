@@ -23179,3 +23179,20 @@
 {"coords": [9.1919, 48.8975], "date": "2026-12-25"}, // Erdgeschosswohnung Ludwigsburg, Einbruch
 //{"coords": [], "date": "2026-12-25"} // Kues, Einbruch
 {"coords": [8.95, 49.9333], "date": "2026-12-25"}, // Umstadt, Dieb
+{"coords": [8.3667, 51.45], "date": "2026-12-25"}, // Firmen Warstein, Einbruch
+{"coords": [8.25, 50.4833], "date": "2026-12-25"}, // Weilburg, Einbruch
+{"coords": [6.6, 51.55], "date": "2026-12-25"}, // Rheinberg, Einbruch
+{"coords": [9.2167, 48.4833], "date": "2026-12-25"}, // Reutlingen, Einbrüche
+{"coords": [8.35, 51.6667], "date": "2026-12-25"}, // Lippstadt, eingebrochen
+{"coords": [8.0472, 52.2799], "date": "2026-12-25"}, // Hinweise Osnabrück, Einbrecher
+{"coords": [8.4833, 49.75], "date": "2026-12-25"}, // Hinweise Gernsheim, Einbrüche
+//{"coords": [], "date": "2026-12-25"} // Günne, Einbrecher
+{"coords": [7.6158, 50.8767], "date": "2026-12-25"}, // Waldbröl, Einbrecher
+{"coords": [7.5408, 50.9056], "date": "2026-12-25"}, // Nümbrecht, Einbruch
+//{"coords": [], "date": "2026-12-25"} // Büderich, Einbruch
+{"coords": [7.6158, 50.8767], "date": "2026-12-25"}, // Waldbröl, gestohlen
+{"coords": [7.5333, 51.05], "date": "2026-12-25"}, // Marienheide, Einbrecher
+{"coords": [8.4592, 49.6436], "date": "2026-12-25"}, // Beute Bürstadt, Einbrüche
+{"coords": [8.875, 53.05], "date": "2026-12-25"}, // Osterholz, Diebstahl
+{"coords": [8.3667, 49.9833], "date": "2026-12-25"}, // Gustavsburg, Einbrecher
+//{"coords": [], "date": "2026-12-25"} // Sehnde, Einbruch

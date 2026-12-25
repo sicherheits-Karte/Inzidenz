@@ -23199,3 +23199,5 @@
 {"coords": [8.6944, 53.8619], "date": "2026-12-25"}, // Zeugen Cuxhaven, Einbruch
 {"coords": [9.95, 52.15], "date": "2026-12-25"}, // Zeugenaufruf Hildesheim, Einbruch
 {"coords": [7.0116, 51.4556], "date": "2026-12-25"}, // Essen, stehlen
+{"coords": [9.4764, 53.6008], "date": "2026-12-25"}, // Einfamilienhaus Stade, Einbruch
+{"coords": [9.4764, 53.6008], "date": "2026-12-25"}, // Mehrere Einbrüche Stade, Einbrüche

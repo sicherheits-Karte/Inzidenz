@@ -23221,3 +23221,4 @@
 {"coords": [7.1675, 51.9436], "date": "2026-12-26"}, // Coesfeld, Einbruch
 //{"coords": [], "date": "2026-12-26"} // Verkaufsbuden und Getränkeanhängern in der Verdener Innenstadt gekommen. Wie bereits am vergangenen Wochenende hebelten bislang unbekannte Täter an den Türen, wobei es lediglich zweimal gelang, in, Einbrüche
 {"coords": [9.2167, 48.4833], "date": "2026-12-26"}, // Brände Reutlingen, Einbrüche
+{"coords": [9.4764, 53.6008], "date": "2026-12-26"}, // Verdacht Stade, entwendet

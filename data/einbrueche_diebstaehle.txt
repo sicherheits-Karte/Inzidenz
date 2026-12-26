@@ -23206,3 +23206,18 @@
 {"coords": [11.0299, 50.9848], "date": "2026-12-26"}, // Fischmarkt Erfurt, Diebstahl
 //{"coords": [], "date": "2026-12-26"} // Höhe, Einbrecher
 {"coords": [7.4667, 52.3667], "date": "2026-12-26"}, // Weihnachten Spelle, Einbruch
+//{"coords": [], "date": "2026-12-26"} // Windhagen, Einbruch
+{"coords": [9.9916, 48.3984], "date": "2026-12-26"}, // Ulm, Einbruch
+{"coords": [8.705, 48.895], "date": "2026-12-26"}, // Pforzheim, gestohlen
+{"coords": [8.0667, 50.3833], "date": "2026-12-26"}, // Limburg, Einbruch
+//{"coords": [], "date": "2026-12-26"} // Einfamilienhaus Baiersbronn, Einbruch
+{"coords": [8.705, 48.895], "date": "2026-12-26"}, // Zeugen Pforzheim, entwendet
+//{"coords": [], "date": "2026-12-26"} // Engelsbrand, entwendet
+{"coords": [8.3708, 52.6078], "date": "2026-12-26"}, // Diepholz, Einbruch
+{"coords": [7.1675, 51.9436], "date": "2026-12-26"}, // Heiligen Abend Coesfeld, Einbruch
+//{"coords": [], "date": "2026-12-26"} // Kellen, Einbruch
+{"coords": [6.4333, 51.8333], "date": "2026-12-26"}, // Emmerich, Einbruch
+//{"coords": [], "date": "2026-12-26"} // Zeugen Ebhausen, Einbruch
+{"coords": [7.1675, 51.9436], "date": "2026-12-26"}, // Coesfeld, Einbruch
+//{"coords": [], "date": "2026-12-26"} // Verkaufsbuden und Getränkeanhängern in der Verdener Innenstadt gekommen. Wie bereits am vergangenen Wochenende hebelten bislang unbekannte Täter an den Türen, wobei es lediglich zweimal gelang, in, Einbrüche
+{"coords": [9.2167, 48.4833], "date": "2026-12-26"}, // Brände Reutlingen, Einbrüche

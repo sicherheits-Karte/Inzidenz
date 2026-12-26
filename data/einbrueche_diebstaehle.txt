@@ -23202,3 +23202,7 @@
 {"coords": [9.4764, 53.6008], "date": "2026-12-25"}, // Einfamilienhaus Stade, Einbruch
 {"coords": [9.4764, 53.6008], "date": "2026-12-25"}, // Mehrere Einbrüche Stade, Einbrüche
 {"coords": [7.2162, 51.4818], "date": "2026-12-26"}, // Zeugen Bochum, Einbruch
+{"coords": [7.7806, 53.5769], "date": "2026-12-26"}, // Wittmund, entwendet
+{"coords": [11.0299, 50.9848], "date": "2026-12-26"}, // Fischmarkt Erfurt, Diebstahl
+//{"coords": [], "date": "2026-12-26"} // Höhe, Einbrecher
+{"coords": [7.4667, 52.3667], "date": "2026-12-26"}, // Weihnachten Spelle, Einbruch

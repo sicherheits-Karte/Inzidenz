@@ -23201,3 +23201,4 @@
 {"coords": [7.0116, 51.4556], "date": "2026-12-25"}, // Essen, stehlen
 {"coords": [9.4764, 53.6008], "date": "2026-12-25"}, // Einfamilienhaus Stade, Einbruch
 {"coords": [9.4764, 53.6008], "date": "2026-12-25"}, // Mehrere Einbrüche Stade, Einbrüche
+{"coords": [7.2162, 51.4818], "date": "2026-12-26"}, // Zeugen Bochum, Einbruch

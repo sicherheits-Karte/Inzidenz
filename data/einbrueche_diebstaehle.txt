@@ -23242,3 +23242,5 @@
 {"coords": [7.9833, 50.5667], "date": "2026-12-27"}, // Westerburg, Diebstahl
 {"coords": [8.6833, 52.15], "date": "2026-12-27"}, // Feiertage Herford, Einbruch
 {"coords": [8.15, 49.4667], "date": "2026-12-27"}, // Weinstraße, Einbruch
+{"coords": [11.1167, 51.1667], "date": "2026-12-27"}, // Sömmerda, entwendet
+{"coords": [10.0936, 48.8372], "date": "2026-12-27"}, // Aalen, Einbruch

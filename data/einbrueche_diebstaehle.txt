@@ -23235,3 +23235,10 @@
 {"coords": [6.6153, 51.8367], "date": "2026-12-27"}, // Wohnung Bocholt, Einbruch
 {"coords": [12.0799, 50.8772], "date": "2026-12-27"}, // Gera, Einbruch
 {"coords": [12.0799, 50.8772], "date": "2026-12-27"}, // Gera, Diebstahl
+{"coords": [10.3333, 49.1667], "date": "2026-12-27"}, // Öffentlichkeitsfahndung Feuchtwangen, Raub
+//{"coords": [], "date": "2026-12-27"} // Marienhausen, Diebstahl
+{"coords": [9.8667, 51.8167], "date": "2026-12-27"}, // Wohnungseinbruchdiebstahl Einbeck, Einbruch
+//{"coords": [], "date": "2026-12-27"} // Eberstadt, Dieb
+{"coords": [7.9833, 50.5667], "date": "2026-12-27"}, // Westerburg, Diebstahl
+{"coords": [8.6833, 52.15], "date": "2026-12-27"}, // Feiertage Herford, Einbruch
+{"coords": [8.15, 49.4667], "date": "2026-12-27"}, // Weinstraße, Einbruch

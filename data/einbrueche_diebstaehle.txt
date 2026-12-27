@@ -23224,3 +23224,14 @@
 {"coords": [9.4764, 53.6008], "date": "2026-12-26"}, // Verdacht Stade, entwendet
 {"coords": [8.5833, 53.55], "date": "2026-12-26"}, // Mitte, Einbruch
 {"coords": [7.8333, 51.7], "date": "2026-12-26"}, // Heessen, Einbrüche
+{"coords": [6.9889, 51.8944], "date": "2026-12-27"}, // Einfamilienhaus Velen, Einbruch
+{"coords": [9.2844, 51.045], "date": "2026-12-27"}, // Einfamilienhaus Borken, Einbruch
+{"coords": [6.6153, 51.8367], "date": "2026-12-27"}, // Einfamilienhaus Bocholt, Einbruch
+{"coords": [6.6153, 51.8367], "date": "2026-12-27"}, // Bocholt, entwendet
+{"coords": [8.6306, 53.05], "date": "2026-12-27"}, // Ahlhorn Delmenhorst, Einbruch
+//{"coords": [], "date": "2026-12-27"} // Ahrhütte, Einbruch
+{"coords": [7.0042, 51.9542], "date": "2026-12-27"}, // Wohnhaus Gescher, Einbruch
+{"coords": [8.24, 50.0822], "date": "2026-12-27"}, // Wiesbaden, Einbruch
+{"coords": [6.6153, 51.8367], "date": "2026-12-27"}, // Wohnung Bocholt, Einbruch
+{"coords": [12.0799, 50.8772], "date": "2026-12-27"}, // Gera, Einbruch
+{"coords": [12.0799, 50.8772], "date": "2026-12-27"}, // Gera, Diebstahl

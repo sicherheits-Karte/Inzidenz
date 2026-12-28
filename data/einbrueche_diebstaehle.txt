@@ -23246,3 +23246,14 @@
 {"coords": [10.0936, 48.8372], "date": "2026-12-27"}, // Aalen, Einbruch
 {"coords": [8.8494, 51.4611], "date": "2026-12-28"}, // Zeugen Marsberg, Einbruch
 //{"coords": [], "date": "2026-12-28"} // Eslohe, Einbruch
+{"coords": [8.2417, 48.7994], "date": "2026-12-28"}, // Baden, Diebstahl
+{"coords": [9.2, 49.4], "date": "2026-12-28"}, // Neckar, eingebrochen
+//{"coords": [], "date": "2026-12-28"} // Kaiserstraße, aufbruch
+{"coords": [9.2167, 48.4833], "date": "2026-12-28"}, // Einbrüche Reutlingen, Einbrüche
+{"coords": [9.1703, 51.3261], "date": "2026-12-28"}, // Wolfhagen, eingebrochen
+{"coords": [8.6833, 50.5833], "date": "2026-12-28"}, // Giessen, Einbruch
+{"coords": [9.1919, 48.8975], "date": "2026-12-28"}, // Ludwigsburg, Einbrüche
+//{"coords": [], "date": "2026-12-28"} // Zeugen Meyn, entwendet
+//{"coords": [], "date": "2026-12-28"} // Großburgwedel, Dieb
+//{"coords": [], "date": "2026-12-28"} // Dornhan, Einbruch
+{"coords": [6.7623, 51.4344], "date": "2026-12-28"}, // Duisburg, Raub

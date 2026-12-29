@@ -23281,3 +23281,5 @@
 {"coords": [8.6833, 50.5833], "date": "2026-12-29"}, // Giessen, Diebstahl
 {"coords": [8.6833, 50.5833], "date": "2026-12-29"}, // Giessen, Dieb
 {"coords": [8.6833, 50.5833], "date": "2026-12-29"}, // Giessen, Einbrüche
+{"coords": [9.9916, 48.3984], "date": "2026-12-29"}, // Ulm, Einbruch
+{"coords": [7.4667, 52.3667], "date": "2026-12-29"}, // Spelle, Einbrecher

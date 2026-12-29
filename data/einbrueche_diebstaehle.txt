@@ -23257,3 +23257,21 @@
 //{"coords": [], "date": "2026-12-28"} // Großburgwedel, Dieb
 //{"coords": [], "date": "2026-12-28"} // Dornhan, Einbruch
 {"coords": [6.7623, 51.4344], "date": "2026-12-28"}, // Duisburg, Raub
+{"coords": [9.8833, 53.3333], "date": "2026-12-29"}, // Buchholz, gestohlen
+{"coords": [11.5164, 51.0264], "date": "2026-12-29"}, // Versuchter Einbruch Apolda, Einbruch
+{"coords": [6.1667, 51.6833], "date": "2026-12-29"}, // Zeugen Goch, entwendet
+{"coords": [6.2333, 51.5833], "date": "2026-12-29"}, // Wertgegenstände Kevelaer, Einbruch
+{"coords": [6.4333, 51.8333], "date": "2026-12-29"}, // Emmerich, Einbruch
+{"coords": [8.4111, 49.9917], "date": "2026-12-29"}, // Wohnung Rüsselsheim, Einbruch
+{"coords": [8.4043, 49.014], "date": "2026-12-29"}, // Einfamilienhaus Karlsruhe, Einbruch
+{"coords": [7.6158, 50.8767], "date": "2026-12-29"}, // Waldbröl Waldbröl, Einbruch
+{"coords": [7.4139, 50.9889], "date": "2026-12-29"}, // Einbrecher Engelskirchen, Einbrecher
+{"coords": [7.5408, 50.9056], "date": "2026-12-29"}, // Nümbrecht, gestohlen
+{"coords": [8.35, 51.6667], "date": "2026-12-29"}, // Flucht Lippstadt, Diebstahl
+//{"coords": [], "date": "2026-12-29"} // Kein Ort gefunden, Einbruch
+{"coords": [8.65, 49.3], "date": "2026-12-29"}, // Walldorf, Einbruch
+{"coords": [10.0, 51.7064], "date": "2026-12-29"}, // Behrensen Northeim, Einbruch
+{"coords": [10.0936, 48.8372], "date": "2026-12-29"}, // Aalen, Einbrüche
+{"coords": [6.6178, 51.6589], "date": "2026-12-29"}, // Wesel, Diebstahl
+//{"coords": [], "date": "2026-12-29"} // Gonsenheim, Einbruch
+{"coords": [8.3667, 49.9833], "date": "2026-12-29"}, // Gustavsburg, gestohlen

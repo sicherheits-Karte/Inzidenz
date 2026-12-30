@@ -23298,3 +23298,8 @@
 {"coords": [9.2108, 49.1425], "date": "2026-12-30"}, // Wachsamkeit Heilbronn, Einbruch
 {"coords": [6.6833, 51.2], "date": "2026-12-30"}, // Autoaufbrecher Neuss, entwendet
 {"coords": [7.82, 47.99], "date": "2026-12-30"}, // Freiburg, Diebstahl
+{"coords": [10.0936, 48.8372], "date": "2026-12-30"}, // Aalen, Raub
+{"coords": [10.7183, 50.9489], "date": "2026-12-30"}, // Landkreis Gotha, entwendet
+{"coords": [9.2167, 48.4833], "date": "2026-12-30"}, // Reutlingen, Raub
+{"coords": [9.9937, 53.5511], "date": "2026-12-30"}, // Hummelsbüttel Hamburg, Einbruch
+{"coords": [8.5331, 52.021], "date": "2026-12-30"}, // Feuerwerkskörper Bielefeld, stehlen

@@ -23285,3 +23285,16 @@
 {"coords": [7.4667, 52.3667], "date": "2026-12-29"}, // Spelle, Einbrecher
 //{"coords": [], "date": "2026-12-29"} // Niederehe, Einbruch
 //{"coords": [], "date": "2026-12-29"} // Wildkamera Üxheim, Diebstahl
+{"coords": [9.6631, 54.3069], "date": "2026-12-30"}, // Rendsburg Rendsburg, Einbruch
+{"coords": [6.1972, 51.6267], "date": "2026-12-30"}, // Weeze, gestohlen
+{"coords": [9.9916, 48.3984], "date": "2026-12-30"}, // Ulm, Einbruch
+{"coords": [9.9916, 48.3984], "date": "2026-12-30"}, // Ulm, gestohlen
+{"coords": [7.82, 47.99], "date": "2026-12-30"}, // Zeugensuche Freiburg, Einbruch
+//{"coords": [], "date": "2026-12-30"} // Schaden Königslutter, Diebstahl
+{"coords": [7.2061, 53.3669], "date": "2026-12-30"}, // Emden, Einbruch
+{"coords": [8.6514, 49.8728], "date": "2026-12-30"}, // Darmstadt, Diebstähle
+//{"coords": [], "date": "2026-12-30"} // POL-PDNR, Diebstahl
+{"coords": [8.3667, 50.0], "date": "2026-12-30"}, // Zusammenhang Bischofsheim, Dieb
+{"coords": [9.2108, 49.1425], "date": "2026-12-30"}, // Wachsamkeit Heilbronn, Einbruch
+{"coords": [6.6833, 51.2], "date": "2026-12-30"}, // Autoaufbrecher Neuss, entwendet
+{"coords": [7.82, 47.99], "date": "2026-12-30"}, // Freiburg, Diebstahl

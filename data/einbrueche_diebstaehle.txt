@@ -23309,3 +23309,8 @@
 {"coords": [7.6, 49.2], "date": "2026-12-30"}, // Wohnungseinbruchdiebstahl Pirmasens, Einbruch
 {"coords": [9.95, 52.15], "date": "2026-12-31"}, // Wohnhaus Hildesheim, Einbruch
 //{"coords": [], "date": "2026-12-31"} // Bad Dürkheim, Raub
+//{"coords": [], "date": "2026-12-31"} // Goldring Landstuhl, Dieb
+{"coords": [8.6833, 53.1667], "date": "2026-12-31"}, // Burglesum-- Bremen, Raub
+{"coords": [8.6306, 53.05], "date": "2026-12-31"}, // Delmenhorst, Einbruch
+{"coords": [7.4044, 53.0772], "date": "2026-12-31"}, // Hoher Sachschaden Papenburg, Einbruch
+{"coords": [8.15, 49.4667], "date": "2026-12-31"}, // Weinstraße, Diebstahl

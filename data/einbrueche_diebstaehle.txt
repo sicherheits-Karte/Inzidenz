@@ -23307,3 +23307,5 @@
 //{"coords": [], "date": "2026-12-30"} // Rodalben zu einem dreisten Trickdiebstahl zum Nachteil eines älteren Ehepaares. Die Polizei ermittelt und warnt vor dieser Betrugsmasche. Gegen, Diebstahl
 {"coords": [8.1128, 49.1994], "date": "2026-12-30"}, // Betrug Verbandsgemeinde Landau Land, Einbruch
 {"coords": [7.6, 49.2], "date": "2026-12-30"}, // Wohnungseinbruchdiebstahl Pirmasens, Einbruch
+{"coords": [9.95, 52.15], "date": "2026-12-31"}, // Wohnhaus Hildesheim, Einbruch
+//{"coords": [], "date": "2026-12-31"} // Bad Dürkheim, Raub

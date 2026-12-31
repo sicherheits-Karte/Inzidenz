@@ -23316,3 +23316,5 @@
 {"coords": [8.15, 49.4667], "date": "2026-12-31"}, // Weinstraße, Diebstahl
 //{"coords": [], "date": "2026-12-31"} // Kein Ort gefunden, Diebstahl
 {"coords": [7.9833, 51.95], "date": "2026-12-31"}, // Schule Warendorf, Einbruch
+//{"coords": [], "date": "2026-12-31"} // Tönisvorst, Raub
+{"coords": [10.9583, 51.2292], "date": "2026-12-31"}, // Greußen, Diebstahl

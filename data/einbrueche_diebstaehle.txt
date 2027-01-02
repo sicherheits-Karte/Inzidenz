@@ -23332,3 +23332,8 @@
 {"coords": [9.9333, 52.9667], "date": "2027-01-01"}, // Heidekreis, Einbruch
 //{"coords": [], "date": "2027-01-02"} // Ilmkreis, Diebstahl
 {"coords": [10.1333, 53.8], "date": "2027-01-01"}, // Nahe, Einbruch
+//{"coords": [], "date": "2027-01-02"} // Landstuhl, Diebstahl
+{"coords": [10.6944, 50.6111], "date": "2027-01-02"}, // Diebstahl Suhl, Diebstahl
+{"coords": [11.0299, 50.9848], "date": "2027-01-02"}, // Erfurt, entwendet
+{"coords": [7.2162, 51.4818], "date": "2027-01-02"}, // Bochum, Einbruch
+{"coords": [7.2162, 51.4818], "date": "2027-01-02"}, // Bochum, Raub

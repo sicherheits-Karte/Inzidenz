@@ -23330,3 +23330,5 @@
 //{"coords": [], "date": "2027-01-01"} // Rhein, Einbruch
 {"coords": [11.1167, 51.1667], "date": "2027-01-01"}, // Sömmerda, Diebstahl
 {"coords": [9.9333, 52.9667], "date": "2027-01-01"}, // Heidekreis, Einbruch
+//{"coords": [], "date": "2027-01-02"} // Ilmkreis, Diebstahl
+{"coords": [10.1333, 53.8], "date": "2027-01-01"}, // Nahe, Einbruch

@@ -23337,3 +23337,11 @@
 {"coords": [11.0299, 50.9848], "date": "2027-01-02"}, // Erfurt, entwendet
 {"coords": [7.2162, 51.4818], "date": "2027-01-02"}, // Bochum, Einbruch
 {"coords": [7.2162, 51.4818], "date": "2027-01-02"}, // Bochum, Raub
+{"coords": [12.9, 53.7], "date": "2027-01-02"}, // Stavenhagen, Einbruch
+{"coords": [9.95, 52.15], "date": "2027-01-02"}, // Einfamilienhaus Hildesheim, Einbruch
+{"coords": [8.4414, 50.0919], "date": "2027-01-02"}, // Kirche Hofheim, Diebstahl
+{"coords": [8.3708, 52.6078], "date": "2027-01-02"}, // Diepholz, Einbruch
+{"coords": [8.0667, 50.3833], "date": "2027-01-02"}, // Waldernbach Limburg, Einbruch
+//{"coords": [], "date": "2027-01-02"} // Bad Wildbad, Einbruch
+{"coords": [7.7806, 53.5769], "date": "2027-01-02"}, // Wittmund, Einbruch
+{"coords": [8.2869, 52.7303], "date": "2027-01-02"}, // Vechta, Diebstahl
